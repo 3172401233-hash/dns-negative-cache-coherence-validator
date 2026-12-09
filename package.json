@@ -1,0 +1,17 @@
+{
+  "name": "dns-negative-cache-coherence-validator",
+  "version": "1.0.0",
+  "description": "DNS recursive resolver cache with coherent positive/negative caching and SLO validation",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "simulate": "node bin/simulate.js",
+    "benchmark": "node bin/benchmark.js",
+    "validate": "node bin/validate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
